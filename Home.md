@@ -32,18 +32,28 @@ tar -xvzf finemap_v1.4.2_x86_64.tgz
 
 [SuSiE](https://github.com/stephenslab/susieR) 
 ```
+# install R package via conda
 conda install conda-forge::r-susier
+
 ```
 [Snakemake](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
 
 ```
+# create and activate environment
 conda create -c conda-forge -c bioconda -n snakemake snakemake
 conda activate snakemake
-snakemake --help
 ```
 - Annotations (**baseline LF2.2 model**) for estimating the functional priors can be downloaded from [here](https://broad-alkesgroup-ukbb-ld.s3.amazonaws.com/UKBB_LD/baselineLF_v2.2.UKB.polyfun.tar.gz). 
 ```
+# if awscli is not available
+conda install awscli
+# download
+aws s3 sync  s3://broad-alkesgroup-ukbb-ld/UKBB_LD/
+
+```
+# download
 wget https://broad-alkesgroup-ukbb-ld.s3.amazonaws.com/UKBB_LD/baselineLF_v2.2.UKB.polyfun.tar.gz
+# unpack 
 tar -xvzf baselineLF_v2.2.UKB.polyfun.tar.gz
 ```
 - Precomputed UKB LD matrices (Alkes Price group) can be downloaded from an Amazon S3 bucket (**s3://broad-alkesgroup-ukbb-ld/UKBB_LD/**).
