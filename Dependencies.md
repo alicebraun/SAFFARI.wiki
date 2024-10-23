@@ -35,6 +35,6 @@ tar -xvzf baselineLF_v2.2.UKB.polyfun.tar.gz
 
 ```
 conda install awscli
-aws s3 sync  s3://broad-alkesgroup-ukbb-ld/UKBB_LD/
-
+mkdir UKBB_LD
+aws s3 cp --no-sign-request  s3://broad-alkesgroup-ukbb-ld/UKBB_LD/ UKBB_LD --recursive
 ```
