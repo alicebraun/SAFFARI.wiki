@@ -1,6 +1,3 @@
-
-## Dependencies
-
 In order to run SAFFARI you need to install the following dependencies prior to the workflow execution: <br>
 
 ### [Polyfun](https://github.com/omerwe/polyfun)
