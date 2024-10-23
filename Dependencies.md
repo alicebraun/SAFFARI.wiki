@@ -27,6 +27,8 @@ conda activate snakemake
 For estimating the functional priors
 
 ```
+mkdir UKBB_priors
+cd UKBB_priors
 wget https://broad-alkesgroup-ukbb-ld.s3.amazonaws.com/UKBB_LD/baselineLF_v2.2.UKB.polyfun.tar.gz
 tar -xvzf baselineLF_v2.2.UKB.polyfun.tar.gz
 ```
