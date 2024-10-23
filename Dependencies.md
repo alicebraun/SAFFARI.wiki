@@ -31,10 +31,10 @@ wget https://broad-alkesgroup-ukbb-ld.s3.amazonaws.com/UKBB_LD/baselineLF_v2.2.U
 tar -xvzf baselineLF_v2.2.UKB.polyfun.tar.gz
 ```
 ### Precomputed UKB LD matrices <br>
-(Alkes Price group) can be downloaded from an Amazon S3 bucket (**s3://broad-alkesgroup-ukbb-ld/UKBB_LD/**).
+LD matrices generate by Alkes Price group can be downloaded from an Amazon S3 bucket via the AWS CLI.
 
 ```
-conda install awscli
+conda install awscli # if no installed
 mkdir UKBB_LD
 aws s3 cp --no-sign-request  s3://broad-alkesgroup-ukbb-ld/UKBB_LD/ UKBB_LD --recursive
 ```
