@@ -15,25 +15,27 @@ The **pipeline** is comprised of the following **2 Snakemake modules:**
 - running the fine-mapping pipeline using GWAS summary statistics and LD reference panels (fine-mapping_multiple or fine-mapping_HRC_multiple)
 
 ## Dependencies
-You need to install the following dependencies prior to the workflow execution:
-- [Polyfun](https://github.com/omerwe/polyfun)
+
+You need to install the following dependencies prior to the workflow execution: <br>
+[Polyfun](https://github.com/omerwe/polyfun)
 ``` 
 git clone https://github.com/omerwe/polyfun
 cd polyfun
 conda env create -f polyfun.yml
 conda activate polyfun
 ```
-- [FINEMAP](http://www.christianbenner.com/)
+[FINEMAP](http://www.christianbenner.com/)
 ```
 wget http://www.christianbenner.com/finemap_v1.4.2_x86_64.tgz
 tar -xvzf finemap_v1.4.2_x86_64.tgz
 ```
 
-- [SuSiE](https://github.com/stephenslab/susieR) 
+[SuSiE](https://github.com/stephenslab/susieR) 
 ```
 conda install conda-forge::r-susier
 ```
-- [Snakemake](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
+[Snakemake](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
+
 ```
 conda create -c conda-forge -c bioconda -n snakemake snakemake
 conda activate snakemake
