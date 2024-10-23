@@ -17,6 +17,11 @@ The **pipeline** is comprised of the following **2 Snakemake modules:**
 ## Dependencies
 You need to install the following dependencies prior to the workflow execution:
 - [Polyfun](https://github.com/omerwe/polyfun)
+` git clone https://github.com/omerwe/polyfun
+cd polyfun
+conda env create -f polyfun.yml
+conda activate polyfun
+`
 - [FINEMAP](http://www.christianbenner.com/)
 - [SuSiE](https://github.com/stephenslab/susieR) 
 - [Snakemake](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
