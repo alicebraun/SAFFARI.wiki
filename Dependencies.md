@@ -34,7 +34,7 @@ tar -xvzf baselineLF_v2.2.UKB.polyfun.tar.gz
 LD matrices generate by Alkes Price group can be downloaded from an Amazon S3 bucket via the AWS CLI.
 
 ```
-conda install awscli # if no installed
+conda install awscli # if not installed
 mkdir UKBB_LD
 aws s3 cp --no-sign-request  s3://broad-alkesgroup-ukbb-ld/UKBB_LD/ UKBB_LD --recursive
 ```
