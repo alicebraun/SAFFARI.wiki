@@ -17,21 +17,49 @@ The **pipeline** is comprised of the following **2 Snakemake modules:**
 ## Dependencies
 You need to install the following dependencies prior to the workflow execution:
 - [Polyfun](https://github.com/omerwe/polyfun)
-` git clone https://github.com/omerwe/polyfun
+``` 
+git clone https://github.com/omerwe/polyfun
 cd polyfun
 conda env create -f polyfun.yml
 conda activate polyfun
-`
+```
 - [FINEMAP](http://www.christianbenner.com/)
+```
+wget http://www.christianbenner.com/finemap_v1.4.2_x86_64.tgz
+tar -xvzf finemap_v1.4.2_x86_64.tgz
+```
+
 - [SuSiE](https://github.com/stephenslab/susieR) 
+```
+conda install conda-forge::r-susier
+```
 - [Snakemake](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
+```
+conda create -c conda-forge -c bioconda -n snakemake snakemake
+conda activate snakemake
+snakemake --help
+```
 - Annotations (**baseline LF2.2 model**) for estimating the functional priors can be downloaded from [here](https://broad-alkesgroup-ukbb-ld.s3.amazonaws.com/UKBB_LD/baselineLF_v2.2.UKB.polyfun.tar.gz). 
+```
+wget https://broad-alkesgroup-ukbb-ld.s3.amazonaws.com/UKBB_LD/baselineLF_v2.2.UKB.polyfun.tar.gz
+tar -xvzf baselineLF_v2.2.UKB.polyfun.tar.gz
+```
 - Precomputed UKB LD matrices (Alkes Price group) can be downloaded from an Amazon S3 bucket (**s3://broad-alkesgroup-ukbb-ld/UKBB_LD/**).
+
+```
+conda install awscli
+awscli  aws s3 sync s3://broad-alkesgroup-ukbb-ld/UKBB_LD/
+```
+
 - Please make sure to check the README file [here](https://github.com/mkoromina/SAFFARI/tree/main/resources) as to how you should name and where you should download the folders contacting the LD panels and priors.
+
 
 **Current Snakemake version used: 7.6.2.**
 
-To download the latest SAFFARI version, simply do: ``git clone https://github.com/mkoromina/SAFFARI``
+To download the latest SAFFARI version, simply do: 
+```
+git clone https://github.com/mkoromina/SAFFARI
+```
 
 ## Introduction to Snakemake
 You can find full documentation of Snakemake [here](https://snakemake.readthedocs.io/en/v7.32.3/). In this section, I’ll provide a brief overview and highlight some particularly useful commands.
