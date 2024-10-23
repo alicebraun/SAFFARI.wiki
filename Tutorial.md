@@ -7,7 +7,12 @@ Make sure to also download <br>
 (ii) the **UKB LD matrices** <br>
 and/or <br>
 **plink bfiles for LD estimation** (depending on the LD format of your data) within the **resources/** directory. <br>
-To ease the running process process, shall be named as follows: (i) baseline-LF2.2 UKB annotations folder as **UKBB_priors**, (ii) the UKB LD panel as **UKBB_LD** and (iii) the plink bfiles for LD estimations as **genotype_ref_panel**.
+
+# File names
+To ease the running process process, shall be named as follows: <br>
+(i) baseline-LF2.2 UKB annotations folder as **UKBB_priors** <br>
+(ii) the UKB LD panel as **UKBB_LD** <br>
+(iii) the plink bfiles for LD estimations as **genotype_ref_panel** <br>
 
 Links to download these files can be found in the Dependency Wiki page.
 
